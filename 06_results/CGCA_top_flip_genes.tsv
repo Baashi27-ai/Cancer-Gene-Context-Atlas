@@ -1,0 +1,7 @@
+gene_symbol	ensembl_id	n_cancers_with_label	n_oncogenic	n_protective	n_neutral	n_rare	n_missing	flip_index	is_flip_any	is_onc_vs_neut_flip	is_onc_vs_prot_flip	is_neut_vs_prot_flip	n_cancers	n_oncogenic_summary	n_protective_summary	n_neutral_summary	n_rare_summary	n_missing_summary	class
+KRAS	ENSG00000133703	4	2	0	2	0	0	0.5	1	1	0	0	4	2	0	2	0	0	CONTEXT_DEPENDENT
+BRCA1	ENSG00000012048	4	1	0	3	0	0	0.25	1	1	0	0	4	1	0	3	0	0	CONTEXT_DEPENDENT
+BRCA2	ENSG00000139618	4	1	0	3	0	0	0.25	1	1	0	0	4	1	0	3	0	0	CONTEXT_DEPENDENT
+CDKN2A	ENSG00000147889	4	1	0	3	0	0	0.25	1	1	0	0	4	1	0	3	0	0	CONTEXT_DEPENDENT
+MYC	ENSG00000136997	4	1	0	3	0	0	0.25	1	1	0	0	4	1	0	3	0	0	CONTEXT_DEPENDENT
+PIK3CA	ENSG00000121879	4	1	0	3	0	0	0.25	1	1	0	0	4	1	0	3	0	0	CONTEXT_DEPENDENT

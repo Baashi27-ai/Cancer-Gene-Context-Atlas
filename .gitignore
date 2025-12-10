@@ -1,0 +1,9 @@
+# Huge raw and processed TCGA matrices – keep local only
+02_data_raw/
+03_data_processed/
+02_data/
+04_annotations/
+
+# Python cache
+_pycache_/
+*.pyc

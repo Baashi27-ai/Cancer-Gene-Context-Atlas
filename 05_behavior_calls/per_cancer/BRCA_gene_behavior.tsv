@@ -1,0 +1,3 @@
+cancer	gene	label	n_samples	n_events	high_n	low_n	death_rate_high	death_rate_low	median_time_high	median_time_low	reason
+BRCA	ENSG00000121879	NEUTRAL	1210	198	607	603	0.200988467874794	0.1260364842454394	989.0	821.0	No strong or consistent difference between high and low groups
+BRCA	ENSG00000141510	NEUTRAL	1210	198	605	605	0.17851239669421487	0.1487603305785124	943.0	904.0	No strong or consistent difference between high and low groups

@@ -1,0 +1,11 @@
+cancer_code	cancer_name	use_flag
+BRCA	Breast invasive carcinoma (all)	1
+LUAD	Lung adenocarcinoma	1
+LUSC	Lung squamous cell carcinoma	0
+COAD	Colon adenocarcinoma	0
+READ	Rectum adenocarcinoma	0
+STAD	Stomach adenocarcinoma	0
+HNSC	Head and Neck squamous cell carcinoma	0
+KIRC	Kidney renal clear cell carcinoma	0
+LIHC	Liver hepatocellular carcinoma	0
+OV	Ovarian serous cystadenocarcinoma	0

@@ -1,0 +1,2 @@
+cancer	gene_symbol	ensembl_id	context_col	context_value	label	n_samples	n_events	hr	p_value	details	log_hr_abs
+COAD	TP53	ENSG00000141510	stage_group	EARLY	PROTECTIVE	276	64	0.8158679237158865	0.0463143181690334	HR=0.816, p=0.04631	0.2035027953097963

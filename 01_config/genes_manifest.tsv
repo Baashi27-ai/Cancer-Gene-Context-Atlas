@@ -1,0 +1,16 @@
+gene_symbol	source	use_flag
+TP53	core	1
+PIK3CA	core	1
+KRAS	core	1
+BRAF	core	1
+BRCA1	core	1
+BRCA2	core	1
+PTEN	core	1
+EGFR	core	1
+MYC	core	1
+RB1	core	1
+CDKN2A	core	1
+NOTCH1	core	1
+NF1	core	1
+SMAD4	core	1
+IDH1	core	1
